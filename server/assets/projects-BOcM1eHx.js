@@ -26,7 +26,7 @@ var projects = [
 		],
 		tags: ["Fintech", "Mobile"],
 		accent: "from-[oklch(0.78_0.18_180)] to-[oklch(0.55_0.2_260)]",
-		cover: "/assets/earlybaze-148a5cf9-BEsSGAND.webp"
+		cover: "/my_portfolio/assets/earlybaze-148a5cf9-BEsSGAND.webp"
 	},
 	{
 		slug: "tercescrow",
@@ -53,7 +53,7 @@ var projects = [
 		],
 		tags: ["Fintech"],
 		accent: "from-[oklch(0.75_0.18_30)] to-[oklch(0.55_0.2_330)]",
-		cover: "/assets/terescrow-9e9c8223-DzWcp551.webp"
+		cover: "/my_portfolio/assets/terescrow-9e9c8223-DzWcp551.webp"
 	},
 	{
 		slug: "gympaddy",
@@ -80,7 +80,7 @@ var projects = [
 		],
 		tags: ["Mobile"],
 		accent: "from-[oklch(0.78_0.2_140)] to-[oklch(0.6_0.18_200)]",
-		cover: "/assets/gympaddy-1d2b5b22-BcHXSnFb.webp"
+		cover: "/my_portfolio/assets/gympaddy-1d2b5b22-BcHXSnFb.webp"
 	},
 	{
 		slug: "colala-mall",
@@ -107,7 +107,7 @@ var projects = [
 		],
 		tags: ["E-Commerce"],
 		accent: "from-[oklch(0.78_0.18_50)] to-[oklch(0.55_0.2_290)]",
-		cover: "/assets/colala-mall-7417f273-xdbn6wAn.webp"
+		cover: "/my_portfolio/assets/colala-mall-7417f273-xdbn6wAn.webp"
 	},
 	{
 		slug: "billspro",

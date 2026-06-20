@@ -9,59 +9,59 @@ var tsrStartManifest = () => ({ routes: {
 			"/work/$slug",
 			"/work/"
 		],
-		preloads: ["/assets/index-Bz5cB0R7.js", "/assets/jsx-runtime-Dyurfefh.js"],
+		preloads: ["/my_portfolio/assets/index-BXFYrulQ.js", "/my_portfolio/assets/jsx-runtime-Dyurfefh.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-Bz5cB0R7.js"
+			src: "/my_portfolio/assets/index-BXFYrulQ.js"
 		} }]
 	},
 	"/": {
 		filePath: "C:/Users/Lenovo/Downloads/sohaib-portfolio/src/routes/index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/routes-CqkN6fXi.js",
-			"/assets/arrow-right-CwcBM6gP.js",
-			"/assets/my_port-D_Wi3-hB.js",
-			"/assets/project-card-BlSrrhmu.js",
-			"/assets/use-reveal-CRp5qXL_.js"
+			"/my_portfolio/assets/routes-CWIoKayS.js",
+			"/my_portfolio/assets/arrow-right-Cl3mX0cP.js",
+			"/my_portfolio/assets/my_port-CvLt7V2B.js",
+			"/my_portfolio/assets/project-card-Pg0cCbHL.js",
+			"/my_portfolio/assets/use-reveal-CRp5qXL_.js"
 		]
 	},
 	"/about": {
 		filePath: "C:/Users/Lenovo/Downloads/sohaib-portfolio/src/routes/about.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/about-DCozJpoR.js",
-			"/assets/my_port-D_Wi3-hB.js",
-			"/assets/use-reveal-CRp5qXL_.js"
+			"/my_portfolio/assets/about-DLzGDbjn.js",
+			"/my_portfolio/assets/my_port-CvLt7V2B.js",
+			"/my_portfolio/assets/use-reveal-CRp5qXL_.js"
 		]
 	},
 	"/contact": {
 		filePath: "C:/Users/Lenovo/Downloads/sohaib-portfolio/src/routes/contact.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/contact-9-tEejSW.js",
-			"/assets/arrow-right-CwcBM6gP.js",
-			"/assets/use-reveal-CRp5qXL_.js"
+			"/my_portfolio/assets/contact-_5hXtH2t.js",
+			"/my_portfolio/assets/arrow-right-Cl3mX0cP.js",
+			"/my_portfolio/assets/use-reveal-CRp5qXL_.js"
 		]
 	},
 	"/work/$slug": {
 		filePath: "C:/Users/Lenovo/Downloads/sohaib-portfolio/src/routes/work.$slug.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/work._slug-D_VxEA2u.js",
-			"/assets/arrow-right-CwcBM6gP.js",
-			"/assets/use-reveal-CRp5qXL_.js",
-			"/assets/work._slug-II0ScJ7V.js"
+			"/my_portfolio/assets/work._slug-_zE7JlTQ.js",
+			"/my_portfolio/assets/work._slug-y_cmuRET.js",
+			"/my_portfolio/assets/arrow-right-Cl3mX0cP.js",
+			"/my_portfolio/assets/use-reveal-CRp5qXL_.js"
 		]
 	},
 	"/work/": {
 		filePath: "C:/Users/Lenovo/Downloads/sohaib-portfolio/src/routes/work.index.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/work.index-DE2B4oGP.js",
-			"/assets/project-card-BlSrrhmu.js",
-			"/assets/use-reveal-CRp5qXL_.js"
+			"/my_portfolio/assets/work.index-Df7V3VoQ.js",
+			"/my_portfolio/assets/project-card-Pg0cCbHL.js",
+			"/my_portfolio/assets/use-reveal-CRp5qXL_.js"
 		]
 	}
 } });

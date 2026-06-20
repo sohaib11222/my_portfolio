@@ -1,4 +1,4 @@
-import { n as projects } from "./projects-XJliveAf.js";
+import { n as projects } from "./projects-BOcM1eHx.js";
 import { t as useReveal } from "./use-reveal-C9Jvb0p_.js";
 import { t as ProjectCard } from "./project-card-C_VqyXRq.js";
 import { useMemo, useState } from "react";

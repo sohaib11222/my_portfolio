@@ -1,7 +1,7 @@
-import { t as Sohaib_Ahmad___CV_default } from "./Sohaib Ahmad - CV-RwMRKGsi.js";
-import { n as projects } from "./projects-XJliveAf.js";
+import { t as Sohaib_Ahmad___CV_default } from "./Sohaib Ahmad - CV-CeJvAUq7.js";
+import { n as projects } from "./projects-BOcM1eHx.js";
 import { t as useReveal } from "./use-reveal-C9Jvb0p_.js";
-import { t as my_port_default } from "./my_port-Dt8yK_pz.js";
+import { t as my_port_default } from "./my_port-C8GWUcFP.js";
 import { t as ProjectCard } from "./project-card-C_VqyXRq.js";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";

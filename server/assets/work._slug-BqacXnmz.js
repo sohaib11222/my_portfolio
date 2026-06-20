@@ -1,5 +1,5 @@
-import { n as projects } from "./projects-XJliveAf.js";
-import { t as Route } from "./work._slug-BBFMYwmM.js";
+import { n as projects } from "./projects-BOcM1eHx.js";
+import { t as Route } from "./work._slug-bSW9J22n.js";
 import { t as useReveal } from "./use-reveal-C9Jvb0p_.js";
 import { Link } from "@tanstack/react-router";
 import { Fragment, jsx, jsxs } from "react/jsx-runtime";

@@ -1,8 +1,8 @@
-import { t as getProject } from "./projects-XJliveAf.js";
+import { t as getProject } from "./projects-BOcM1eHx.js";
 import { createFileRoute, lazyRouteComponent, notFound } from "@tanstack/react-router";
 //#region src/routes/work.$slug.tsx
 var $$splitNotFoundComponentImporter = () => import("./work._slug-BFjD6RBB.js");
-var $$splitComponentImporter = () => import("./work._slug-DluYSfgj.js");
+var $$splitComponentImporter = () => import("./work._slug-BqacXnmz.js");
 var Route = createFileRoute("/work/$slug")({
 	loader: ({ params }) => {
 		const project = getProject(params.slug);

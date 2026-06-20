@@ -1,5 +1,5 @@
-import { t as Sohaib_Ahmad___CV_default } from "./Sohaib Ahmad - CV-RwMRKGsi.js";
-import { t as Route$5 } from "./work._slug-BBFMYwmM.js";
+import { t as Sohaib_Ahmad___CV_default } from "./Sohaib Ahmad - CV-CeJvAUq7.js";
+import { t as Route$5 } from "./work._slug-bSW9J22n.js";
 import { useEffect, useState } from "react";
 import { HeadContent, Link, Outlet, Scripts, createFileRoute, createRootRouteWithContext, createRouter, lazyRouteComponent, useRouter, useRouterState } from "@tanstack/react-router";
 import { jsx, jsxs } from "react/jsx-runtime";
@@ -7,7 +7,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ArrowUpRight, Download, Github, Linkedin, Mail, Menu, X } from "lucide-react";
 import { Toaster } from "sonner";
 //#region src/styles.css?url
-var styles_default = "/assets/styles-BsYxds2z.css";
+var styles_default = "/my_portfolio/assets/styles-BsYxds2z.css";
 //#endregion
 //#region src/lib/lovable-error-reporting.ts
 function reportLovableError(error, context = {}) {
@@ -442,7 +442,7 @@ var Route$3 = createFileRoute("/contact")({
 });
 //#endregion
 //#region src/routes/about.tsx
-var $$splitComponentImporter$2 = () => import("./about-DVv3VR1T.js");
+var $$splitComponentImporter$2 = () => import("./about-qFbZzQsc.js");
 var Route$2 = createFileRoute("/about")({
 	head: () => ({ meta: [
 		{ title: "About — Sohaib Ahmad" },
@@ -463,7 +463,7 @@ var Route$2 = createFileRoute("/about")({
 });
 //#endregion
 //#region src/routes/index.tsx
-var $$splitComponentImporter$1 = () => import("./routes-D4-GLX56.js");
+var $$splitComponentImporter$1 = () => import("./routes-c4BrIAA-.js");
 var Route$1 = createFileRoute("/")({
 	head: () => ({ meta: [
 		{ title: "Sohaib Ahmad — Full Stack Developer" },
@@ -484,7 +484,7 @@ var Route$1 = createFileRoute("/")({
 });
 //#endregion
 //#region src/routes/work.index.tsx
-var $$splitComponentImporter = () => import("./work.index-DFphykB_.js");
+var $$splitComponentImporter = () => import("./work.index-BvXC-2ct.js");
 var Route = createFileRoute("/work/")({
 	head: () => ({ meta: [
 		{ title: "Work — Sohaib Ahmad" },
